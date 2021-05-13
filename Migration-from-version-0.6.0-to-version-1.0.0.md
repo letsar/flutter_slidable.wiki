@@ -1,5 +1,3 @@
-# Migration from version 0.6.0 to version 1.0.0
-
 There are a lot of breaking changes between the version 0.6.0 and the 1.0.0.
 This document aims to identify them and to help you to migrate your code.
 
