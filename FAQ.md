@@ -1,5 +1,3 @@
-# FAQ
-
 ## How to prevent my `SlidableAction` to be closed after it has been tapped?
 The `CustomSlidableAction` and `SlidableAction` widgets have an `autoClose` constructor parameter with a default value to `true`.
 If you don't want your action to be closed automatically, set the `autoClose` value to `false`.
