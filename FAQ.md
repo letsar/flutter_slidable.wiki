@@ -29,13 +29,12 @@ Just set the `dismissible` to the action pane you want to be dismissed and not t
 You can set the `confirmDismiss` callback of the dismissal to show a dialog letting the user deciding if they want to confirm the action.
 
 ## How to keep only one `Slidable` open?
-You will have to set the same `groupTag` value to all the `Slidables` that share the same group and add a `SlidableNotificationListener` above your `Slidables`.
+You will have to set the same `groupTag` value to all the `Slidable`s that share the same group and add a `SlidableAutoCloseBehavior` above your `Slidable`s.
 
-In the snippet below, the first two `Slidables` have the same group, so only one of them can be open, while the last `Slidable` is independent of the others.
+In the snippet below, the first two `Slidable`s have the same group, so only one of them can be open, while the last `Slidable` is independent of the others.
 
 ```dart
-SlidableNotificationListener(
-  onNotification: (notification) {},
+SlidableAutoCloseBehavior(
   child: ListView(
     children: [
       Slidable(
